@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer components {
+  /* Reusing lucide icons needs base styles sometimes */
+  .lucide {
+    @apply inline-block;
+  }
+}
